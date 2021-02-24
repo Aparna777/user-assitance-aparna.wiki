@@ -4,3 +4,4 @@ Here is my documentation
 
 | column1 | column2 | column3 | column4 |
 --- |---| --- | --- |
+![This is an apple.](https://github.com/Aparna777/user-assitance-aparna/blob/main/apple.jpg)
